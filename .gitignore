@@ -1,0 +1,20 @@
+# ==== Backend (Spring Boot / Maven / Gradle) ====
+target/
+*.log
+*.class
+*.jar
+*.war
+*.iml
+/.idea/
+/.settings/
+/.project
+.classpath
+
+# ==== Frontend (Angular/Node) ====
+node_modules/
+dist/
+.env
+
+# ==== General ====
+.DS_Store
+.vscode/
